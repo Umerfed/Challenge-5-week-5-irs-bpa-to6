@@ -1,0 +1,25 @@
+{
+  "model": "course.learner_45_umer.case_selection_model",
+  "model_description": "Gives each examination case a score, a relative risk indicator for training, from twelve fields of its return; the score is never a finding about a taxpayer.",
+  "aliases": {
+    "champion": "1"
+  },
+  "versions": [
+    {
+      "version": "1",
+      "run_id": "241244b3aa8b4e68a3cca519c01593c0",
+      "description": "Trained on the course's training table, course.returns.model_train, with week 4's twelve features (filing status, income, deduction and tax fields and their ratios to AGI); this is the version champion names now."
+    },
+    {
+      "version": "2",
+      "run_id": "cd29e4cfbdc14235b70cd0f21ebda8f1",
+      "description": "Version 2 is not in use. The case review team found that it missed 5 returns (CS-2026-0141, CS-2026-0147, CS-2026-0152, CS-2026-0158, CS-2026-0163) with an empty deduction line that version 1 selected. champion is back on version 1."
+    },
+    {
+      "version": "3",
+      "run_id": "c01ef9a217454c88b578f53cf14d5179",
+      "description": "Rolled back to version 1: trained without the other_income_amt field (other income, line 8). The case review team's message shows that of 15 reviewed returns where the examination found the tax was wrong, version 1 selected 14 but this version selected only 8, missing CS-2026-0412, CS-2026-0419, CS-2026-0423, CS-2026-0431, CS-2026-0436 and CS-2026-0440, each reporting other income above $15,000."
+    }
+  ],
+  "read_at": "2026-12-11T17:07:11+00:00"
+}

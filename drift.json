@@ -1,0 +1,7 @@
+{
+  "feature": "other_income_amt",
+  "training_average": 7584.05,
+  "batch_average": 14959.356,
+  "action": "accept",
+  "reason": "other_income_amt moved most: its average almost doubled, from 7584.05 in training to 14959.356 in the later season's batch (share_of_change 0.9725). I accept it for now: version 1 was trained with other_income_amt, so it still uses the field that moved, the endpoint is healthy, and rolling back is no answer because version 3 left other income out and missed the case review team's six cases. Next I will watch whether other_income_amt starts deciding the score on its own (the share of yes scores among returns with high other income), and agi_amt and total_income, which rose about 12%; if either keeps moving, I retrain."
+}
